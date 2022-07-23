@@ -1,0 +1,9 @@
+**task NO.1**
+
+***
+
+
+#In this repository you can see my work on the first task :
+
+1- how to use the wisdom ESP32 for the first time 
+2- web page that convert the talk into text also in arabic. 
